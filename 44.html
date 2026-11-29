@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System Using DOM</title>
+    <link rel="stylesheet" href="assignment.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Student Management System Using DOM</h1>
+        <h1>Student Registration Form</h1>
+        <form id="studentForm">
+            <input id="studentName" placeholder="Student Name">
+            <input id="rollNumber" placeholder="Roll Number">
+            <input id="section" placeholder="Section">
+            <input id="age" type="number" placeholder="Age">
+            <input id="address" placeholder="Address">
+            <input id="phone" placeholder="Phone Number">
+            <button type="submit">Add Student</button>
+            <button type="button" id="clearBtn">Clear Form</button>
+        </form>
+        <p id="message" class="message"></p>
+        <h2>Student Records</h2>
+        <table>
+            <thead><tr><th>Roll No.</th><th>Name</th><th>Section</th><th>Age</th><th>Address</th><th>Phone</th><th>Action</th></tr></thead>
+            <tbody id="studentTable"></tbody>
+        </table>
+    </main>
+    <script src="DOM_Q11_Bonus_Student_Management.js"></script>
+</body>
+</html>
